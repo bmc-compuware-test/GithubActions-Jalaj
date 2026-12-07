@@ -2,13 +2,13 @@
 on: workflow_dispatch
 
 jobs:
-  run-ispw-generate:
+  run-code-pipeline-build:
     runs-on: [self-hosted]
-    name: A job to generate source in Code Pipeline
+    name: A job to build source in Code Pipeline
     steps:
-      - name: Generate
-        uses: bmc-compuware/ispw-generate@ZENG-493310_generate_ws_2.3.1_to_ws_8.23.0
-        id: generate
+      - name: Build
+        uses: bmc-compuware/ispw-build@fix-ispw-build-vulnerabilities
+        id: build
         with:
           ces_url: "http://172.19.89.166:48226/"
           ces_token: "f32adfee-ffd4-437d-b8ba-93988fcfa308"
