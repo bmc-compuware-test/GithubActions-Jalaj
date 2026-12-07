@@ -7,7 +7,7 @@ jobs:
     name: A job to generate source in Code Pipeline
     steps:
       - name: Generate
-        uses: bmc-compuware/ispw-generate@feature/ZENG-438508-(1/2)-GitHub-Actions-need-to-have-ability-to-act-on-a-Container-for-Generate-action
+        uses: bmc-compuware/ispw-generate@v1
         id: generate
         with:
           ces_url: "http://172.19.89.166:48226/"
