@@ -14,7 +14,8 @@ jobs:
           ces_token: "f32adfee-ffd4-437d-b8ba-93988fcfa308"
           srid: TPTP
           runtime_configuration: TPTP
-          assignment_id: KATE012560
-          level: DEV2
+          assignment_id: ISP1000580
+          level: STG1
+          task_id: 7EA8624E8472
       - name: Get the set ID for the generate
         run: echo "The Code Pipeline set used for the generate is ${{ steps.generate.outputs.set_id }}"
