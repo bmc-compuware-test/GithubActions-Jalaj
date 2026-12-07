@@ -2,13 +2,13 @@
 on: workflow_dispatch
 
 jobs:
-  run-ispw-generate-deploy:
+  run-ispw-deploy:
     runs-on: [self-hosted]
     name: A job to deploy source in Code Pipeline
     steps:
-      - name: Build
+      - name: Deploy
         uses: bmc-compuware/ispw-deploy@fix-ispw-deploy-vulnerabilities
-        id: build
+        id: deploy
         with:
           ces_url: "http://172.19.89.166:48226/"
           ces_token: "f32adfee-ffd4-437d-b8ba-93988fcfa308"
