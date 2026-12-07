@@ -1,0 +1,21 @@
+
+on: workflow_dispatch
+
+jobs:
+  run-ispw-generate:
+    runs-on: [self-hosted]
+    name: A job to generate source in Code Pipeline
+    steps:
+      - name: Generate
+        uses: bmc-compuware/ispw-generate@ZENG-493310_generate_ws_2.3.1_to_ws_8.23.0
+        id: generate
+        with:
+          ces_url: "http://172.19.89.166:48226/"
+          ces_token: "f32adfee-ffd4-437d-b8ba-93988fcfa308"
+          srid: TPTP
+          runtime_configuration: TPTP
+          assignment_id: ISP1000580
+          level: STG1
+          task_id: 7EA8624E8472
+      - name: Get the set ID for the generate
+        run: echo "The Code Pipeline set used for the generate is ${{ steps.generate.outputs.set_id }}"
