@@ -10,8 +10,8 @@ jobs:
         uses: bmc-compuware/ispw-generate@feature/ZENG-438508-(1/2)-GitHub-Actions-need-to-have-ability-to-act-on-a-Container-for-Generate-action
         id: generate
         with:
-          ces_url: "http://localhost:48080/"
-          ces_token: "b9bbe27f-5ced-4b72-a39d-fd215d661626"
+          ces_url: "http://172.19.89.166:48226/"
+          ces_token: "f32adfee-ffd4-437d-b8ba-93988fcfa308"
           srid: TPTP
           runtime_configuration: TPTP
           assignment_id: KATE012560
