@@ -7,7 +7,7 @@ jobs:
     name: A job to generate source in Code Pipeline
     steps:
       - name: Generate
-        uses: bmc-compuware/ispw-generate@v1
+        uses: bmc-compuware/ispw-generate@ZENG-493310_generate_ws_2.3.1_to_ws_8.23.0
         id: generate
         with:
           ces_url: "http://172.19.89.166:48226/"
